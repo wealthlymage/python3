@@ -1,0 +1,6 @@
+read.py
+python.py
+__pycache__/
+tests/
+venv/
+myis.txt
